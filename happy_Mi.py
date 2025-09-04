@@ -64,7 +64,7 @@ def set_random_seed(seed_value):
 
 if __name__ == "__main__":
     model_directory = "./models/happy_tensorrt_Mi"
-    config_file = "./models/happy_cfg/tensorrt_realtime.pkl"
+    config_file = "./models/happy/tensorrt_realtime.pkl"
     engine = StreamEngine(config_file, model_directory)
 
     audio_input = ".female_en_2.wav"
